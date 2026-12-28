@@ -23,6 +23,9 @@ and date dimensions.
 3. Cell phones brought in $671K at a 53.55% margin,
    below the overall 55.55%. Suggested action:
    review their pricing and costs.
+4. 2024 revenue was $1.72M, up 34.05% on 2023.
+   Suggested action: review which categories drove
+   the growth before planning stock.
 
 ## Screenshots
 ![Overview](overview.png)
